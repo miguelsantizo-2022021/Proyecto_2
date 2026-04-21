@@ -1,0 +1,119 @@
+:root {
+    --dark-blue: #091d36;
+    --medium-blue: #3a4e7a;
+    --light-blue: #5e83ba;
+    --soft-blue: #c2d2e9;
+    --gray-bg: #f1f1f0;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--gray-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-blue);
+}
+
+.header-nav {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    padding: 1.2rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.header-nav h1 {
+    font-size: 1.4rem;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+.btn-exit {
+    background-color: transparent;
+    color: var(--white);
+    padding: 7px 18px;
+    text-decoration: none;
+    border: 1px solid var(--soft-blue);
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-exit:hover {
+    background-color: var(--soft-blue);
+    color: var(--dark-blue);
+}
+
+.dashboard-grid {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.metro-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid var(--soft-blue);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.metro-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--light-blue);
+    border-radius: 8px 8px 0 0;
+}
+
+.metro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 20px rgba(9, 29, 54, 0.1);
+    border-color: var(--medium-blue);
+}
+
+.metro-card h3 {
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.metro-card p {
+    color: var(--medium-blue);
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.btn-action {
+    background-color: var(--medium-blue);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-action:hover {
+    background-color: var(--dark-blue);
+}
